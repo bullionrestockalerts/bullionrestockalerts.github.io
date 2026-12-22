@@ -19,7 +19,7 @@ h3{font-size:17px;margin:20px 0 4px}a{color:#e8900c}a.cta{color:#111}nav a{margi
 @media(max-width:520px){.stats{grid-template-columns:1fr 1fr}}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When does Costco restock silver?", "acceptedAnswer": {"@type": "Answer", "text": "There's no fixed schedule. Since Dec 8, 2026, Costco.com silver has restocked most often around 1 PM\u20132 PM ET, and Friday has been the busiest day. The same item often comes back several times in one day."}}, {"@type": "Question", "name": "How fast does Costco silver sell out?", "acceptedAnswer": {"@type": "Answer", "text": "The typical silver restock on Costco.com lasts about 1h 10m, and 46% are gone within 1 hour. The fastest one tracked sold out in 7 min."}}, {"@type": "Question", "name": "What is the best time to buy silver at Costco?", "acceptedAnswer": {"@type": "Answer", "text": "Check around 1 PM\u20132 PM ET, especially on Fridays. If an item just sold out, check again in 10\u201320 minutes, because restocks often come in waves."}}, {"@type": "Question", "name": "Which Costco silver product restocks the most?", "acceptedAnswer": {"@type": "Answer", "text": "So far it's 1 oz 2027 Royal Canadian Mint Canadian Maple Leaf Silver Coin, 25-count, with 18 restocks tracked."}}, {"@type": "Question", "name": "How can I get Costco silver restock alerts?", "acceptedAnswer": {"@type": "Answer", "text": "Join the free Discord, which pings you the moment gold or silver restocks: Bullion Restock Alerts."}}]}</script></head><body><main>
 <nav><a href="./">Gold tracker</a><a href="silver.html">Silver tracker</a></nav>
-<p class="muted">Costco.com (US) · online only · stats updated Dec 22, 2026 11:18 AM ET</p>
+<p class="muted">Costco.com (US) · online only · stats updated Dec 22, 2026 11:35 AM ET</p>
 <h1>When Does Costco Restock Silver?</h1>
 <p>A script checks Costco.com every few minutes and logs every silver restock. Here's what's in stock now, and what the data shows since Dec 8, 2026.</p>
 <a class="cta" href="https://sites.google.com/view/bullionrestockalerts">Get pinged the second silver restocks →</a>
@@ -28,6 +28,8 @@ h3{font-size:17px;margin:20px 0 4px}a{color:#e8900c}a.cta{color:#111}nav a{margi
 (function(){
 var M="silver",box=document.getElementById("live"),J=document.querySelector("a.cta").href;
 function et(s){return new Date(s*1000).toLocaleString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"})+" ET";}
+function day(s){return new Date(s*1000).toLocaleDateString("en-US",{timeZone:"America/New_York"});}
+function since(s){return (day(s)==day(Date.now()/1000)?"":new Date(s*1000).toLocaleDateString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric"})+", ")+et(s);}
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
 function off(){box.className="live off";box.innerHTML='<b>Live status unavailable right now.</b> <a href="'+J+'">Get live alerts in Discord →</a>';}
 fetch("status.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(s){
@@ -37,7 +39,7 @@ fetch("status.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.
   if(now.length){
     box.className="live on";
     h="<b>🟢 In stock right now ("+now.length+")</b><ul>"+now.map(function(i){
-      return '<li><a href="'+esc(i.url)+'" rel="nofollow">'+esc(i.name)+"</a>"+(i.since?" · since "+et(i.since):"")+"</li>";}).join("")+"</ul>";
+      return '<li><a href="'+esc(i.url)+'" rel="nofollow">'+esc(i.name)+"</a>"+(i.since?" · since "+since(i.since):"")+"</li>";}).join("")+"</ul>";
   }else{
     box.className="live";
     var l=s.last[M];
