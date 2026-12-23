@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Costco Gold Restock Alerts (No Subscription) | Bullion Restock Alerts</title><link rel="canonical" href="https://bullionrestockalerts.github.io/free-costco-gold-alerts.html">
+<meta name="description" content="Free Costco gold and silver restock alerts on Discord or email. No subscription. Each alert shows price, premium over spot and estimated flip profit.">
+<style>body{margin:0;background:#111;color:#eee;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:auto;padding:28px 18px 60px}h1{font-size:30px;line-height:1.2;margin:.2em 0}
+h2{font-size:20px;margin:30px 0 8px;color:#e8900c}h3{font-size:17px;margin:20px 0 4px}.muted{color:#999}
+a{color:#e8900c}.cta{display:block;text-align:center;background:#e8900c;color:#111;font-weight:700;padding:16px;
+border-radius:10px;text-decoration:none;margin:22px 0;font-size:18px}a.cta.alt{background:#1c1c1c;color:#e8900c;border:2px solid #e8900c;margin-top:-10px}
+nav a{margin-right:14px}.live{background:#1c1c1c;border:1px solid #333;border-radius:10px;padding:16px;margin:12px 0}
+.live.on{border-color:#2ecc71}.live ul{margin:8px 0;padding-left:20px}.live .muted{font-size:14px;margin-top:6px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:#1c1c1c;border-radius:10px;padding:14px}.stat b{display:block;font-size:24px}
+table{width:100%;border-collapse:collapse;font-size:14px}td{padding:8px 6px;border-bottom:1px solid #262626;vertical-align:top}
+.bar{display:flex;align-items:center;gap:10px;margin:6px 0}.bar span{width:70px;color:#999}.bar i{display:block;height:16px;background:#e8900c;border-radius:4px}
+label{display:block;margin:14px 0 4px;color:#bbb}select,input{width:100%;box-sizing:border-box;padding:12px;border-radius:8px;border:1px solid #333;background:#1c1c1c;color:#eee;font-size:16px}
+.big{font-size:34px;font-weight:700}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a free Costco gold restock alert?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Bullion Restock Alerts is free: you get pinged on Discord or by email the moment gold or silver is back on Costco.com. Join here."}}, {"@type": "Question", "name": "Why are some Costco gold trackers paid?", "acceptedAnswer": {"@type": "Answer", "text": "Paid trackers usually add extras like text messages, in-store stock or dealer buyback prices. For the main thing, knowing the second gold is back online, you don't need to pay."}}, {"@type": "Question", "name": "Do I need Discord?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can get the same alerts by email instead."}}, {"@type": "Question", "name": "What's in each alert?", "acceptedAnswer": {"@type": "Answer", "text": "The product, the price, the gold spot price, how much it's over spot, and an estimated flip profit with 4% back (2% Executive + 2% card), with a direct link to the Costco page."}}, {"@type": "Question", "name": "Is it really free? What's the catch?", "acceptedAnswer": {"@type": "Answer", "text": "No catch and no card needed. The tracker is supported by optional donations from people who got a bar thanks to an alert."}}, {"@type": "Question", "name": "Does it cover in-store Costco gold?", "acceptedAnswer": {"@type": "Answer", "text": "No, only Costco.com (US) online stock, which is where most gold restocks happen."}}]}</script></head><body><main>
+<nav><a href="in-stock.html">In stock now</a><a href="restock-schedule.html">Restock schedule</a><a href="costco-gold-value.html">Value calculator</a><a href="free-costco-gold-alerts.html">Free alerts</a><a href="./">Gold</a><a href="silver.html">Silver</a></nav>
+<h1>Free Costco Gold Restock Alerts</h1>
+<p class="muted">No subscription · no card · 276 gold restocks tracked so far</p>
+<p><b>Get pinged the moment gold or silver is back on Costco.com, for free.</b> Other trackers charge a monthly fee. This one doesn't.</p>
+<a class="cta" href="https://discord.gg/8bQt7W5jBU">Get free Discord alerts →</a>
+<a class="cta alt" href="https://dbcbe0fb.sibforms.com/serve/MUIFAE3McwqlSCZTaoaQYiApaj45mqRrYmPHBajTk1iLdv-eX3iy-1ZGO8J_pKcU4ElcAw4S5TguvsNnnObQDauVlCgY5fHh4vOLSXrDrjWvUz-WukSv4u5q5VRs6zjrGfOF3RRKZOx8CyzpkwyLDiilb5iZBm-unGWWUa1VZT-Cn_opdCJku4BnHq0ga0qWgvH_uwazVSZ9XoxEeA==">📧 No Discord? Get free email alerts</a>
+<div id="live" class="live"><b>Checking what's in stock…</b></div>
+<script>
+(function(){
+var M="gold",P="",SP="status.json",box=document.getElementById("live"),J=document.querySelector("a.cta").href;
+function et(s){return new Date(s*1000).toLocaleString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"})+" ET";}
+function day(s){return new Date(s*1000).toLocaleDateString("en-US",{timeZone:"America/New_York"});}
+function since(s){return (day(s)==day(Date.now()/1000)?"":new Date(s*1000).toLocaleDateString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric"})+", ")+et(s);}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function off(){box.className="live off";box.innerHTML='<b>Live status unavailable right now.</b> <a href="'+J+'">Get live alerts in Discord →</a>';}
+fetch(SP+"?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(s){
+  var age=(Date.now()/1000-s.checked)/60;
+  if(!(age<15))return off();
+  var now=s.in_stock.filter(function(i){return P?i.name==P:i.metal==M;}),h="";
+  if(now.length){
+    box.className="live on";
+    h="<b>🟢 In stock right now ("+now.length+")</b><ul>"+now.map(function(i){
+      return '<li><a href="'+esc(i.url)+'" rel="nofollow">'+esc(i.name)+"</a>"+(i.since?" · since "+since(i.since):"")+"</li>";}).join("")+"</ul>";
+  }else{
+    box.className="live";
+    var l=P?(s.last_by_name||{})[P]:s.last[M];
+    h="<b>"+(P?"Not in stock right now.":"Nothing in stock right now.")+"</b>"+(l?"<br>Last restock: "+esc(l.name)+", "+esc(l.when)+" ET, lasted "+esc(l.lasted)+".":"");
+  }
+  box.innerHTML=h+'<div class="muted">Last checked '+et(s.checked)+'. Discord members get pinged the second it restocks.</div>';
+}).catch(off);
+})();
+</script>
+<h2>What you get, free</h2>
+<ul>
+<li>A ping the second a gold or silver item comes back in stock online</li>
+<li>Price, gold spot price and the premium over spot in every alert</li>
+<li>An estimated flip profit with 4% back (2% Executive + 2% card), so you know if it's a good buy</li>
+<li>🔥 Near-spot deal alerts when Costco prices something close to spot</li>
+<li>A sold-out update, so you know how fast it went</li>
+<li>The <a href="restock-schedule.html">restock schedule</a>, <a href="in-stock.html">live stock tracker</a> and <a href="costco-gold-value.html">value calculator</a></li>
+</ul>
+<h2>FAQ</h2><h3>Is there a free Costco gold restock alert?</h3><p>Yes. Bullion Restock Alerts is free: you get pinged on Discord or by email the moment gold or silver is back on Costco.com. <a href="https://discord.gg/8bQt7W5jBU">Join here</a>.</p><h3>Why are some Costco gold trackers paid?</h3><p>Paid trackers usually add extras like text messages, in-store stock or dealer buyback prices. For the main thing, knowing the second gold is back online, you don't need to pay.</p><h3>Do I need Discord?</h3><p>No. You can get the same alerts by email instead.</p><h3>What's in each alert?</h3><p>The product, the price, the gold spot price, how much it's over spot, and an estimated flip profit with 4% back (2% Executive + 2% card), with a direct link to the Costco page.</p><h3>Is it really free? What's the catch?</h3><p>No catch and no card needed. The tracker is supported by optional donations from people who got a bar thanks to an alert.</p><h3>Does it cover in-store Costco gold?</h3><p>No, only Costco.com (US) online stock, which is where most gold restocks happen.</p>
+<div class="live" style="border-color:#444">☕ Find this useful? <a href="https://ko-fi.com/bullionrestockalerts">Support the tracker</a>. It keeps it free for everyone.</div>
+<a class="cta" href="https://discord.gg/8bQt7W5jBU">Join free →</a>
+<p class="muted">Not affiliated with Costco. Profit estimates are rough and not financial advice.</p>
+</main></body></html>
