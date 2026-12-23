@@ -7,9 +7,15 @@
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
-background-image:radial-gradient(900px 420px at 50% -120px,rgba(242,181,58,.16),transparent 70%);background-repeat:no-repeat}
+background-image:radial-gradient(1000px 480px at 70% -140px,rgba(242,181,58,.17),transparent 70%),
+radial-gradient(700px 400px at -10% 10%,rgba(242,181,58,.06),transparent 70%);background-repeat:no-repeat}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:24px 24px;
+-webkit-mask-image:linear-gradient(180deg,#000,transparent 60%);mask-image:linear-gradient(180deg,#000,transparent 60%)}
+.content h3{color:var(--txt)}
+.content>p,.content li{color:#d0d0d5}
 .top{position:sticky;top:0;z-index:10;background:rgba(10,10,11,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .in{max-width:780px;margin:auto;padding:10px 18px 0}
+.top .in{max-width:1140px;margin:auto;padding:10px 18px 0}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--txt)!important;text-decoration:none;letter-spacing:-.01em}
 .brand i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#ffd77a,var(--gold) 45%,var(--gold2));box-shadow:0 0 18px rgba(242,181,58,.45);flex:none}
 .brand small{font-weight:600;color:var(--mut);font-size:12px;margin-left:auto;border:1px solid var(--line);border-radius:99px;padding:2px 9px}
@@ -18,7 +24,32 @@ nav::-webkit-scrollbar{display:none}
 nav a{flex:none;margin:0!important;padding:6px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:#cfcfd4!important;
 text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
 nav a:hover,nav a.cur{background:rgba(242,181,58,.12);border-color:rgba(242,181,58,.5);color:var(--gold)!important}
-main{max-width:780px;margin:auto;padding:26px 18px 40px}
+main{max-width:1140px;margin:auto;padding:26px 18px 40px}
+.wrap{display:block}
+.wrap.side-bottom{display:flex;flex-direction:column}.wrap.side-bottom .side{order:3}
+.hero{padding:6px 0 4px}
+.hero>p:not(.muted){font-size:18px;color:#d6d6db;max-width:640px}
+.join{background:linear-gradient(160deg,#1d1a12,#141416 55%);border:1px solid rgba(242,181,58,.35);border-radius:18px;padding:18px;margin:16px 0}
+.join-k{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--gold)}
+.join>b{display:block;font-size:20px;line-height:1.25;margin:4px 0 8px;letter-spacing:-.01em}
+.join ul{list-style:none;padding:0;margin:0 0 4px;color:#cfcfd4;font-size:15px}
+.join li{padding:3px 0 3px 24px;position:relative}
+.join li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
+.join .cta{margin:14px 0 10px}.join a.cta.alt{margin:0}
+.side .stats{grid-template-columns:1fr!important;gap:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.side .stat{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 16px;font-size:14px}
+.side .stat:last-child{border-bottom:0}
+.side .stat b{order:2;font-size:20px!important;margin:0;white-space:nowrap;text-align:right}
+.content h2:first-child{margin-top:28px}
+.join p.muted{margin:12px 0 0!important;font-size:13px!important;text-align:center}
+@media(max-width:959px){.stick{display:flex;flex-direction:column}.stick>.live{order:-1}}
+@media(min-width:960px){
+ .wrap,.wrap.side-bottom{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"hero side" "content side";column-gap:44px;align-items:start}
+ .hero{grid-area:hero}.content{grid-area:content}.side{grid-area:side;order:0}
+ .stick{position:sticky;top:120px}
+ .join{margin-top:8px}
+ .content h2:first-child{margin-top:24px}
+}
 h1{font-size:clamp(28px,6vw,40px);line-height:1.12;margin:.15em 0 .35em;letter-spacing:-.025em;font-weight:800}
 h2{font-size:21px;margin:42px 0 12px;color:var(--txt);letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
 h2:before{content:"";width:4px;height:20px;border-radius:2px;background:linear-gradient(var(--gold),var(--gold2))}
@@ -64,13 +95,13 @@ select:focus,input:focus{border-color:var(--gold)}
 .big{font-size:40px;font-weight:800;color:var(--gold);letter-spacing:-.02em;line-height:1.1}
 h3+p{color:#cfcfd4}
 .foot{border-top:1px solid var(--line);margin-top:30px}
-.foot .in{max-width:780px;margin:auto;padding:22px 18px 40px;color:var(--mut);font-size:13px}
+.foot .in{max-width:1140px;margin:auto;padding:22px 18px 40px;color:var(--mut);font-size:13px}
 .foot a{color:#cfcfd4;margin-right:14px;text-decoration:none}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Costco gold in stock right now?", "acceptedAnswer": {"@type": "Answer", "text": "Check the live box at the top of this page. It shows every gold and silver item that is in stock on Costco.com at the last check, with the time it came back. When nothing is in stock, it shows the last restock and how long it lasted."}}, {"@type": "Question", "name": "How often does Costco restock gold?", "acceptedAnswer": {"@type": "Answer", "text": "Often. Since Dec 8, 2026, Costco.com gold has restocked 276 times, about 19.7 times a day on average. The busiest time is around 1 PM\u20132 PM ET."}}, {"@type": "Question", "name": "How long does Costco gold stay in stock?", "acceptedAnswer": {"@type": "Answer", "text": "Not long. A typical gold restock lasts about 14 min. Silver lasts longer, about 1h 50m on average."}}, {"@type": "Question", "name": "How do I know the moment Costco gold is back in stock?", "acceptedAnswer": {"@type": "Answer", "text": "Join the free Discord for instant pings, or get free email alerts: Bullion Restock Alerts."}}]}</script></head><body><header class="top"><div class="in"><a class="brand" href="./"><i></i>Bullion Restock Alerts<small>Free · live</small></a><nav><a class="cur" href="in-stock.html">In stock now</a><a href="restock-schedule.html">Restock schedule</a><a href="costco-gold-value.html">Value calculator</a><a href="free-costco-gold-alerts.html">Free alerts</a><a href="./">Gold</a><a href="silver.html">Silver</a></nav></div></header><main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Costco gold in stock right now?", "acceptedAnswer": {"@type": "Answer", "text": "Check the live box at the top of this page. It shows every gold and silver item that is in stock on Costco.com at the last check, with the time it came back. When nothing is in stock, it shows the last restock and how long it lasted."}}, {"@type": "Question", "name": "How often does Costco restock gold?", "acceptedAnswer": {"@type": "Answer", "text": "Often. Since Dec 8, 2026, Costco.com gold has restocked 276 times, about 19.7 times a day on average. The busiest time is around 1 PM\u20132 PM ET."}}, {"@type": "Question", "name": "How long does Costco gold stay in stock?", "acceptedAnswer": {"@type": "Answer", "text": "Not long. A typical gold restock lasts about 14 min. Silver lasts longer, about 1h 50m on average."}}, {"@type": "Question", "name": "How do I know the moment Costco gold is back in stock?", "acceptedAnswer": {"@type": "Answer", "text": "Join the free Discord for instant pings, or get free email alerts: Bullion Restock Alerts."}}]}</script></head><body><header class="top"><div class="in"><a class="brand" href="./"><i></i>Bullion Restock Alerts<small>Free · live</small></a><nav><a class="cur" href="in-stock.html">In stock now</a><a href="restock-schedule.html">Restock schedule</a><a href="costco-gold-value.html">Value calculator</a><a href="free-costco-gold-alerts.html">Free alerts</a><a href="./">Gold</a><a href="silver.html">Silver</a></nav></div></header><main><div class="wrap side-bottom"><section class="hero">
 <h1>Is Costco Gold In Stock Right Now?</h1>
-<p class="muted">Live check of Costco.com (US), online only · checked every few minutes · stats updated Dec 23, 2026 4:38 PM ET</p>
-<h2>🟡 Gold</h2>
+<p class="muted">Live check of Costco.com (US), online only · checked every few minutes · stats updated Dec 23, 2026 4:44 PM ET</p>
+</section><aside class="side"><div class="stick"><div class="join"><div class="join-k">FREE ALERTS</div><b>Never miss a Costco gold drop</b><ul><li>Pinged the second it restocks</li><li>Premium over spot + flip estimate</li><li>🔥 Near-spot deal alerts</li></ul><a class="cta" href="https://discord.gg/8bQt7W5jBU">Get free restock alerts →</a></div></div></aside><div class="content"><h2>🟡 Gold</h2>
 <a class="cta" href="https://discord.gg/8bQt7W5jBU">Get pinged the second gold restocks →</a>
 <div id="live-gold" class="live"><b>Checking what's in stock…</b></div>
 <script>
@@ -138,4 +169,4 @@ See the full history on the <a href="./">gold tracker</a> and <a href="silver.ht
 <h2>FAQ</h2><h3>Is Costco gold in stock right now?</h3><p>Check the live box at the top of this page. It shows every gold and silver item that is in stock on Costco.com at the last check, with the time it came back. When nothing is in stock, it shows the last restock and how long it lasted.</p><h3>How often does Costco restock gold?</h3><p>Often. Since Dec 8, 2026, Costco.com gold has restocked 276 times, about 19.7 times a day on average. The busiest time is around 1 PM–2 PM ET.</p><h3>How long does Costco gold stay in stock?</h3><p>Not long. A typical gold restock lasts about 14 min. Silver lasts longer, about 1h 50m on average.</p><h3>How do I know the moment Costco gold is back in stock?</h3><p>Join the free Discord for instant pings, or get free email alerts: <a href="https://discord.gg/8bQt7W5jBU">Bullion Restock Alerts</a>.</p>
 <a class="cta" href="https://discord.gg/8bQt7W5jBU">Don't miss the next one →</a>
 <p class="muted">Not affiliated with Costco. Some downtime possible, so counts are a minimum.</p>
-</main><footer class="foot"><div class="in"><a href="in-stock.html">In stock now</a><a href="restock-schedule.html">Schedule</a><a href="costco-gold-value.html">Calculator</a><a href="free-costco-gold-alerts.html">Free alerts</a><p>Bullion Restock Alerts · independent tracker of Costco.com (US) gold and silver. Not affiliated with Costco.</p></div></footer></body></html>
+</div></div></main><footer class="foot"><div class="in"><a href="in-stock.html">In stock now</a><a href="restock-schedule.html">Schedule</a><a href="costco-gold-value.html">Calculator</a><a href="free-costco-gold-alerts.html">Free alerts</a><p>Bullion Restock Alerts · independent tracker of Costco.com (US) gold and silver. Not affiliated with Costco.</p></div></footer></body></html>
