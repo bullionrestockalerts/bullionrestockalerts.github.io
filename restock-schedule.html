@@ -6,6 +6,11 @@
 :root{--bg:#fbf4e6;--bg2:#ffffff;--card:#ffffff;--card2:#fbf0dc;--line:#eddcbf;--txt:#1d1a14;--mut:#7a6a52;
 --a1:#e2b867;--a2:#a8752a;--a3:#7a5212;--ink:#1d1a14;--glow:rgba(168,117,42,.28);--onA:#2a1a00;
 --band:linear-gradient(120deg,#fbf1dc 0%,#f0d9a6 40%,#dcb066 75%,#c38f3a 100%);--green:#12a35a;--greenbg:#eafaf1}
+body.t-mix{--bg:#f8f6f2;--card2:#f4f1ea;--line:#e7e1d6;--mut:#6f6a60;
+--band:linear-gradient(115deg,#fbf1dc 0%,#f0d9a6 30%,#f3ece0 50%,#e3eaf3 68%,#c5d2e1 100%)}
+body.t-mix .bar i,body.t-mix .col i{background:linear-gradient(90deg,var(--a1),var(--a2))}
+body.t-mix .duo>div:last-child .live:not(.on){border-color:#dde5ef}
+body.t-mix .stat:nth-child(even) b{background:linear-gradient(135deg,#7f93ab,#4d6380);-webkit-background-clip:text;background-clip:text}
 body.t-silver{--bg:#f5f8fc;--card2:#eef3f9;--line:#dde5ef;--txt:#17202b;--mut:#5f6c7c;
 --a1:#c9d6e5;--a2:#7f93ab;--a3:#4d6380;--glow:rgba(77,99,128,.25);--onA:#ffffff;
 --band:linear-gradient(120deg,#ffffff 0%,#e7eef6 35%,#c5d2e1 70%,#9aaec6 100%)}
@@ -16,8 +21,11 @@ body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,
 border-bottom:1px solid var(--line)}
 .top .in{max-width:1320px;margin:auto;padding:10px clamp(16px,3vw,40px) 0;display:flex;flex-wrap:wrap;align-items:center;column-gap:24px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:18px;color:var(--txt)!important;text-decoration:none;letter-spacing:-.02em;padding-bottom:10px}
-.brand i{width:30px;height:30px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,#fff3d6,#e8c06e 35%,#b8822f 70%,#7a5212);
-box-shadow:0 2px 10px rgba(168,117,42,.45),inset 0 0 0 3px rgba(255,255,255,.35)}
+.duo-coin{position:relative;width:40px;height:32px;flex:none}
+.duo-coin i{position:absolute;width:26px;height:26px;border-radius:50%}
+.duo-coin .cs{right:0;top:0;background:radial-gradient(circle at 35% 30%,#ffffff,#dfe7f0 35%,#9fb0c4 70%,#5d6f86);box-shadow:0 2px 8px rgba(77,99,128,.35),inset 0 0 0 2px rgba(255,255,255,.5)}
+.duo-coin .cg{left:0;bottom:0;background:radial-gradient(circle at 35% 30%,#fff3d6,#e8c06e 35%,#b8822f 70%,#7a5212);box-shadow:0 0 0 2px #fff,0 2px 8px rgba(168,117,42,.45),inset 0 0 0 2px rgba(255,255,255,.35)}
+body.t-silver .duo-coin .cs{z-index:2;box-shadow:0 0 0 2px #fff,0 2px 8px rgba(77,99,128,.4),inset 0 0 0 2px rgba(255,255,255,.5)}
 .brand small{font-weight:700;color:var(--green);font-size:12px;background:var(--greenbg);border-radius:99px;padding:3px 10px 3px 20px;position:relative}
 .brand small:before{content:"";position:absolute;left:8px;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:var(--green);animation:pulse 1.8s infinite}
 nav{display:flex;gap:6px;overflow-x:auto;padding:0 0 12px;scrollbar-width:none;margin-left:auto}
@@ -26,7 +34,6 @@ nav a{flex:none;margin:0!important;padding:7px 14px;border-radius:99px;color:#4a
 body.t-silver nav a{color:#3c4a5c!important}
 nav a:hover{background:var(--card2)}
 nav a.cur,body.t-silver nav a.cur{background:var(--ink);color:#fff!important}
-body.t-silver .brand i{background:radial-gradient(circle at 35% 30%,#ffffff,#dfe7f0 35%,#9fb0c4 70%,#5d6f86);box-shadow:0 2px 10px rgba(77,99,128,.4),inset 0 0 0 3px rgba(255,255,255,.5)}
 @media(max-width:820px){nav{margin-left:0;width:100%}}
 .band{background:var(--band);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
 .band:before{content:"";position:absolute;right:-120px;top:-160px;width:560px;height:560px;border-radius:50%;
@@ -164,9 +171,9 @@ body.t-silver .foot{background:#17202b;color:#c4cfdc}
 .foot a{color:#fff;margin-right:18px;text-decoration:none;font-weight:650}
 .foot p{opacity:.75}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Costco restock gold?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, very often. Costco doesn't publish a restock schedule, but tracking Costco.com every few minutes since Dec 8, 2026 has logged 305 gold restocks, about 18.3 a day."}}, {"@type": "Question", "name": "When does Costco restock gold?", "acceptedAnswer": {"@type": "Answer", "text": "There's no fixed time, but there is a pattern: the busiest hour has been 1 PM\u20132 PM Eastern, and Saturday has had the most restocks. The quietest hours are overnight."}}, {"@type": "Question", "name": "How often does Costco restock gold?", "acceptedAnswer": {"@type": "Answer", "text": "About 18.3 gold restocks a day on Costco.com. The typical gap between one gold restock and the next is about 32 min."}}, {"@type": "Question", "name": "How long does Costco gold stay in stock?", "acceptedAnswer": {"@type": "Answer", "text": "Not long. A typical gold restock lasts about 15 min. 13% are gone within 5 minutes, 51% within 15 minutes."}}, {"@type": "Question", "name": "Is Costco gold sold out right now?", "acceptedAnswer": {"@type": "Answer", "text": "Check the live box on this page or the live in-stock tracker, which shows what was in stock at the last check."}}, {"@type": "Question", "name": "How can I find out when Costco gold is back in stock?", "acceptedAnswer": {"@type": "Answer", "text": "Get a free alert the moment it restocks, on Discord or by email: Bullion Restock Alerts."}}]}</script><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#f0d9a6"></head><body class="t-gold"><header class="top"><div class="in"><a class="brand" href="./"><i></i>Bullion Restock Alerts<small>Live</small></a><nav><a href="in-stock.html">In stock now</a><a href="./">Gold</a><a href="silver.html">Silver</a><a class="cur" href="restock-schedule.html">Restock schedule</a><a href="costco-gold-value.html">Value calculator</a><a class="nav-cta" href="free-costco-gold-alerts.html">Get free alerts</a></nav></div></header><main><section class="band"><div class="in"><div class="hero">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Costco restock gold?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, very often. Costco doesn't publish a restock schedule, but tracking Costco.com every few minutes since Dec 8, 2026 has logged 305 gold restocks, about 18.3 a day."}}, {"@type": "Question", "name": "When does Costco restock gold?", "acceptedAnswer": {"@type": "Answer", "text": "There's no fixed time, but there is a pattern: the busiest hour has been 1 PM\u20132 PM Eastern, and Saturday has had the most restocks. The quietest hours are overnight."}}, {"@type": "Question", "name": "How often does Costco restock gold?", "acceptedAnswer": {"@type": "Answer", "text": "About 18.3 gold restocks a day on Costco.com. The typical gap between one gold restock and the next is about 32 min."}}, {"@type": "Question", "name": "How long does Costco gold stay in stock?", "acceptedAnswer": {"@type": "Answer", "text": "Not long. A typical gold restock lasts about 15 min. 13% are gone within 5 minutes, 51% within 15 minutes."}}, {"@type": "Question", "name": "Is Costco gold sold out right now?", "acceptedAnswer": {"@type": "Answer", "text": "Check the live box on this page or the live in-stock tracker, which shows what was in stock at the last check."}}, {"@type": "Question", "name": "How can I find out when Costco gold is back in stock?", "acceptedAnswer": {"@type": "Answer", "text": "Get a free alert the moment it restocks, on Discord or by email: Bullion Restock Alerts."}}]}</script><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#f0d9a6"></head><body class="t-gold"><header class="top"><div class="in"><a class="brand" href="./"><span class="duo-coin"><i class="cs"></i><i class="cg"></i></span>Bullion Restock Alerts<small>Live</small></a><nav><a href="in-stock.html">In stock now</a><a href="./">Gold</a><a href="silver.html">Silver</a><a class="cur" href="restock-schedule.html">Restock schedule</a><a href="costco-gold-value.html">Value calculator</a><a class="nav-cta" href="free-costco-gold-alerts.html">Get free alerts</a></nav></div></header><main><section class="band"><div class="in"><div class="hero">
 <h1>Does Costco Restock Gold? Here's the Schedule Costco Doesn't Publish</h1>
-<p class="muted">Costco.com (US), online only · based on 305 tracked gold restocks since Dec 8, 2026 · updated Dec 25, 2026 11:37 AM ET</p>
+<p class="muted">Costco.com (US), online only · based on 305 tracked gold restocks since Dec 8, 2026 · updated Dec 25, 2026 11:41 AM ET</p>
 <p><b>Yes, Costco restocks gold often, about 18.3 times a day.</b> Costco doesn't announce a schedule, so this page is built from checking Costco.com every few minutes and logging every restock.</p>
 
 
