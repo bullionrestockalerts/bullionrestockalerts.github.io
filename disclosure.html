@@ -132,15 +132,25 @@ display:flex;align-items:center;justify-content:center}
 .content>p,.content li,h3+p{color:#344054}
 .content h2:first-child{margin-top:30px}
 .wrap.side-bottom{display:flex;flex-direction:column}.wrap.side-bottom .side{order:3}
-@media(max-width:1019px){.stick{display:flex;flex-direction:column}.stick>.live{order:-1}.side{margin-top:8px}}
+@media(max-width:1019px){.stick{display:flex;flex-direction:column}.stick>.live{order:-1}.side{margin-top:8px}
+ .sg>.partner,.join .quote{display:none}.partner.m-end{margin-top:28px}}
+p.more{margin:10px 0 4px;font-weight:700}
 @media(min-width:1020px){
  .wrap,.wrap.side-bottom{display:grid;grid-template-columns:minmax(0,1fr) 380px;grid-template-areas:"content side";column-gap:56px;align-items:start}
  .content{grid-area:content;max-width:860px}.side{grid-area:side;order:0;margin-top:-130px;position:relative;z-index:5;align-self:stretch}
  .stick{display:flex;flex-direction:column;height:100%}
  .stick>.live{order:1;margin-top:0}.stick>.stats{order:2;margin-top:0}
- .stick>.join{order:3;position:sticky;top:96px;margin-top:4px}
- .stick>.partner{order:4;margin-top:14px}
+ .stick>.sg{order:3;position:sticky;top:84px;margin-top:4px}
+ .sg>.partner{margin-top:14px}.sg>.join{margin-top:0}
  .stick>.join:only-child{margin-top:0}
+ .partner.m-end{display:none}
+ .content a.cta.end{display:none}
+}
+@media(min-width:1020px) and (max-height:899px){
+ .stick>.sg{display:contents}
+ .sg>.partner{order:3;margin-top:14px}
+ .sg>.join{order:4;position:sticky;top:84px;margin-top:14px}
+ .join .quote{display:none}
  .content a.cta.end{display:none}
 }
 .coin{display:inline-block;width:20px;height:20px;border-radius:6px;vertical-align:-4px;margin-right:10px;flex:none}
@@ -190,7 +200,7 @@ display:flex;align-items:center;justify-content:center}
 <h1>About, Partners &amp; Disclosure</h1>
 <p>Bullion Restock Alerts is an independent tracker of Costco.com (US) gold and silver restocks, run by one person. We are <b>not affiliated with Costco</b>.</p>
 
-</div></div></section><div class="wrap side-bottom"><aside class="side"><div class="stick"><div class="join"><div class="join-k">FREE ALERTS</div><b>Never miss a Costco gold drop</b><ul><li>Checks Costco every few minutes, not hourly. Most gold drops sell out in 15–30 min</li><li>Pinged the second it restocks</li><li>Email alerts too, no Discord needed</li></ul><a class="cta" href="https://discord.gg/8bQt7W5jBU">Get free restock alerts →</a><a class="cta alt" href="https://dbcbe0fb.sibforms.com/serve/MUIFAE3McwqlSCZTaoaQYiApaj45mqRrYmPHBajTk1iLdv-eX3iy-1ZGO8J_pKcU4ElcAw4S5TguvsNnnObQDauVlCgY5fHh4vOLSXrDrjWvUz-WukSv4u5q5VRs6zjrGfOF3RRKZOx8CyzpkwyLDiilb5iZBm-unGWWUa1VZT-Cn_opdCJku4BnHq0ga0qWgvH_uwazVSZ9XoxEeA==">📧 Get email alerts instead</a><blockquote class="quote">“You made buying from Costco easier. Picked up 2 buys since joining. That normally would've taken me a month.”<span>Member, Discord</span></blockquote></div></div></aside><div class="content"><h2>How we make money</h2>
+</div></div></section><div class="wrap side-bottom"><aside class="side"><div class="stick"><div class="sg"><div class="join"><div class="join-k">FREE ALERTS</div><b>Never miss a Costco gold drop</b><ul><li>Checks Costco every few minutes, not hourly. Most gold drops sell out in 15–30 min</li><li>Pinged the second it restocks</li><li>Email alerts too, no Discord needed</li></ul><a class="cta" href="https://discord.gg/8bQt7W5jBU">Get free restock alerts →</a><a class="cta alt" href="https://dbcbe0fb.sibforms.com/serve/MUIFAE3McwqlSCZTaoaQYiApaj45mqRrYmPHBajTk1iLdv-eX3iy-1ZGO8J_pKcU4ElcAw4S5TguvsNnnObQDauVlCgY5fHh4vOLSXrDrjWvUz-WukSv4u5q5VRs6zjrGfOF3RRKZOx8CyzpkwyLDiilb5iZBm-unGWWUa1VZT-Cn_opdCJku4BnHq0ga0qWgvH_uwazVSZ9XoxEeA==">📧 Get email alerts instead</a><blockquote class="quote">“You made buying from Costco easier. Picked up 2 buys since joining. That normally would've taken me a month.”<span>Member, Discord</span></blockquote></div></div></div></aside><div class="content"><h2>How we make money</h2>
 <p>The alerts are free. To keep them free, some links on this site and in our alerts are <b>partnerships</b>. If you use them, we may earn a small fee or referral credit, at no extra cost to you. We only list places we'd point a friend to, and a partnership never changes the restock data or the prices we show.</p>
 <ul>
 <li><b>Defy The Grid</b> gives our members a discount with code <b>BULLIONALERTS</b>. We don't currently earn from this code.</li>
