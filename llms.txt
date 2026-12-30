@@ -1,0 +1,19 @@
+# Bullion Restock Alerts
+
+> Free, independent tracker of Costco.com (US) gold and silver restocks. A bot checks Costco every few minutes, logs every restock and sell-out, and sends free alerts on Discord or by email. Not affiliated with Costco.
+
+## Key facts
+- Tracking Costco.com gold and silver restocks since December 8, 2026.
+- 393 gold restocks logged so far; a typical gold restock sells out in about 16 min.
+- Alerts are free (Discord or email). Some links are partnerships; see the disclosure page.
+
+## Pages
+- [Costco gold restock tracker](https://bullionrestockalerts.com/): live stock, restock history and best times to check
+- [Costco silver restock tracker](https://bullionrestockalerts.com/silver.html)
+- [Is Costco gold in stock right now?](https://bullionrestockalerts.com/in-stock.html)
+- [Costco gold restock schedule](https://bullionrestockalerts.com/restock-schedule.html): busiest days and hours
+- [What is my Costco gold worth? Calculator](https://bullionrestockalerts.com/costco-gold-value.html)
+- [Where to sell Costco gold: dealer buyback prices](https://bullionrestockalerts.com/where-to-sell-costco-gold.html)
+- [Costco gold sales tax by state](https://bullionrestockalerts.com/costco-gold-sales-tax-by-state.html)
+- [Free Costco gold alerts](https://bullionrestockalerts.com/free-costco-gold-alerts.html)
+- [About, partners and disclosure](https://bullionrestockalerts.com/disclosure.html)
