@@ -4,7 +4,7 @@
 
 ## Key facts
 - Tracking Costco.com gold and silver restocks since December 8, 2026.
-- 420 gold restocks logged so far; a typical gold restock sells out in about 19 min.
+- 421 gold restocks logged so far; a typical gold restock sells out in about 19 min.
 - Alerts are free (Discord or email). Some links are partnerships; see the disclosure page.
 
 ## Pages
