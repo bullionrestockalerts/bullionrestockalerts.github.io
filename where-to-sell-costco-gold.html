@@ -120,13 +120,18 @@ display:flex;align-items:center;justify-content:center}
 .join .cta{margin:16px 0 10px}.join a.cta.alt{margin:0}
 .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0 6px}
 .rv{margin:0;padding:16px 18px;border:1px solid #e4e7ec;border-radius:16px;background:#fff;font-size:15px;line-height:1.5;color:#1d2939}
+.mail{margin:22px 0;padding:16px 18px;border:1px solid #e4e7ec;border-radius:16px;background:#fff;display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center}
+.mail b{font-size:16px;color:#1d2939}.mail span{grid-column:1;font-size:13.5px;color:#667085}
+.mail a{grid-column:2;grid-row:1/span 2;padding:10px 16px;border-radius:12px;background:#101418;color:#fff!important;font-weight:700;text-decoration:none;white-space:nowrap}
+@media(max-width:560px){.mail{grid-template-columns:1fr}.mail a{grid-column:1;grid-row:auto;margin-top:10px;text-align:center}}
 .bought{margin:18px 0 8px}.bought .bf{margin:10px 0 0;font-size:14px;color:#667085}.bought .bt{margin:0 0 8px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#667085}
 .bought .bl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .bought a{display:block;padding:12px 14px;border:1px solid #e4e7ec;border-radius:14px;background:#fff;text-decoration:none;color:#1d2939}
 .bought a:hover{border-color:#c9962b}.bought b{display:block;font-size:15px}.bought span{display:block;margin-top:3px;font-size:13px;color:#667085}
 @media(max-width:640px){.bought .bl{gap:6px}.bought a{padding:10px 8px;text-align:center}
  .bought b{font-size:13px;line-height:1.3}.bought span{display:none}
- main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+ main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ main table>tbody{display:table;width:100%}}
 .wins{list-style:none;padding:0;margin:6px 0}.wins li{padding:6px 0}
 .rv span{display:block;margin-top:10px;font-size:12.5px;color:#667085}
 .join .quote{margin:14px 0 0;padding:12px 14px;border-left:3px solid var(--ink);background:#f6f7f9;border-radius:10px;font-size:14px;color:#344054;font-style:italic}
@@ -250,4 +255,4 @@ fetch("status.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.
 }).catch(function(){});
 })();
 </script>
-</div></div></main><footer class="foot"><div class="in"><a href="in-stock.html">In stock now</a><a href="restock-schedule.html">Schedule</a><a href="costco-gold-value.html">Calculator</a><a href="free-costco-gold-alerts.html">Free alerts</a><a href="where-to-sell-costco-gold.html">Where to sell</a><a href="costco-gold-sales-tax-by-state.html">Sales tax by state</a><a href="how-to-buy-gold-at-costco.html">How to buy</a><a href="disclosure.html">About &amp; disclosure</a><p>Bullion Restock Alerts · independent tracker of Costco.com (US) gold and silver. Not affiliated with Costco.</p></div></footer><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d883762125da4d29a2554fffad9f4972"}'></script></body></html>
+</div></div></main><footer class="foot"><div class="in"><a href="in-stock.html">In stock now</a><a href="restock-schedule.html">Schedule</a><a href="costco-gold-value.html">Calculator</a><a href="free-costco-gold-alerts.html">Free alerts</a><a href="where-to-sell-costco-gold.html">Where to sell</a><a href="costco-gold-sales-tax-by-state.html">Sales tax by state</a><a href="how-to-buy-gold-at-costco.html">How to buy</a><a href="costco-gold-restock-report.html">Monthly report</a><a href="disclosure.html">About &amp; disclosure</a><p>Bullion Restock Alerts · independent tracker of Costco.com (US) gold and silver. Not affiliated with Costco.</p></div></footer><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d883762125da4d29a2554fffad9f4972"}'></script></body></html>
